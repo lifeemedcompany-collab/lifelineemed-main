@@ -504,7 +504,7 @@ body.has-hero .nav.scrolled{background:transparent;backdrop-filter:none;border-b
   .steps{grid-template-columns:1fr}
   .footer__top{grid-template-columns:1fr 1fr}
 }
-@media(max-width:1180px){
+@media(max-width:1360px){
   .nav__links{display:none}
   .nav__burger{display:block}
   .nav__actions .btn--gold{display:none}
@@ -563,3 +563,6 @@ body.has-hero .nav.scrolled{background:transparent;backdrop-filter:none;border-b
   .brand__name span{display:block;font-size:7px;letter-spacing:1.2px}
 }
 @media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}}
+
+/* wider nav shell so the eight menu links and button fit */
+.nav__inner,.nav.scrolled .nav__inner{max-width:1340px;gap:14px}
