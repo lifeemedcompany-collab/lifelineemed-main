@@ -569,3 +569,6 @@ body.has-hero .nav.scrolled{background:transparent;backdrop-filter:none;border-b
 
 /* healthcare page: tall photos, so heads and feet are not cropped */
 .img-gallery.care-photos img{height:auto;max-height:none;aspect-ratio:3/4;object-fit:cover}
+
+/* care team: keep the cards centred whatever the head count */
+.grid.care-team{grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center}
