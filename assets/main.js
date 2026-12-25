@@ -6,6 +6,7 @@
     { label: "Home", href: "index.html" },
     { label: "About", href: "about.html" },
     { label: "Clinical Trials", href: "clinical-trials.html" },
+    { label: "Healthcare Services", href: "healthcare-services.html" },
     { label: "Conferences & Events", href: "conferences.html" },
     { label: "Training Programs", href: "training.html" },
     { label: "Publications", href: "publications.html" },
@@ -80,6 +81,7 @@
           '<li><a href="about.html">About Us</a></li>' +
           '<li><a href="about.html#services">Our Services</a></li>' +
           '<li><a href="clinical-trials.html">Clinical Trials</a></li>' +
+          '<li><a href="healthcare-services.html">Healthcare Services</a></li>' +
           '<li><a href="conferences.html">Conferences &amp; Events</a></li>' +
           '<li><a href="training.html">Training Programs</a></li>' +
         "</ul></div>" +
