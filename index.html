@@ -10,50 +10,52 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-<link rel="stylesheet" href="assets/styles.css?v=73" />
+<link rel="stylesheet" href="assets/styles.css?v=74" />
 </head>
-<body class="has-hero">
+<body class="has-hero home">
 <div id="site-nav"></div>
 
 <!-- HERO (full-bleed dark skyline) -->
 <header class="hero--dark">
   <div class="container">
-    <span class="pill"><span class="dot"></span> Official Publisher of the American Journal of Research &amp; Innovation</span>
-    <div class="hero__brandline">Lifeline Emed Companies</div>
-    <h1>Clinical Trials | Healthcare Services | Site Management Organization (SMO) | International Scientific Conferences | American Journal of Research &amp; Innovation</h1>
-    <p class="hero__lead">Lifeline Emed Companies LLC is a United States–based organization advancing scholarly publishing, healthcare innovation, scientific research, education, and global collaboration.</p>
-    <div class="hero__cta">
-      <a class="btn btn--gold" href="contact.html">Submit Your Manuscript</a>
-      <a class="btn btn--light" href="https://journal.lifelineemed.com/" target="_blank" rel="noopener">Explore the Journal →</a>
-    </div>
-    <div class="hero__stats">
-      <div class="s"><b>5</b><span>Research Domains</span></div>
-      <div class="s"><b>10</b><span>Manuscript Types</span></div>
-      <div class="s"><b>7</b><span>Global Locations</span></div>
-      <div class="s"><b>4×</b><span>Quarterly / Year</span></div>
+    <div class="home-hero">
+      <div class="home-hero__intro">
+        <span class="pill"><span class="dot"></span> Official Publisher of the American Journal of Research &amp; Innovation</span>
+        <div class="hero__brandline">Lifeline Emed Companies</div>
+        <h1><span>Clinical Trials</span> <span>Healthcare Services</span> <span>Site Management Organization (SMO)</span> <span>International Scientific Conferences</span> <span>American Journal of Research &amp; Innovation</span></h1>
+        <p class="hero__lead">Lifeline Emed Companies LLC is a United States–based organization advancing scholarly publishing, healthcare innovation, scientific research, education, and global collaboration.</p>
+        <div class="hero__cta">
+          <a class="btn btn--gold" href="contact.html">Submit Your Manuscript</a>
+          <a class="btn btn--light" href="https://journal.lifelineemed.com/" target="_blank" rel="noopener">Explore the Journal →</a>
+        </div>
+        <div class="hero__stats">
+          <div class="s"><b>5</b><span>Research Domains</span></div>
+          <div class="s"><b>10</b><span>Manuscript Types</span></div>
+          <div class="s"><b>7</b><span>Global Locations</span></div>
+          <div class="s"><b>4×</b><span>Quarterly / Year</span></div>
+        </div>
+      </div>
+      <nav class="hero-services" aria-labelledby="heroServicesTitle">
+        <h2 id="heroServicesTitle">Lifeline Healthcare Services</h2>
+        <ul>
+          <li><a href="healthcare-services.html#skilled-nursing">Skilled Nursing Services<span aria-hidden="true">→</span></a></li>
+          <li><a href="healthcare-services.html#home-care">Home Healthcare Services<span aria-hidden="true">→</span></a></li>
+          <li><a href="healthcare-services.html#physical-therapy">Physical Therapy (PT)<span aria-hidden="true">→</span></a></li>
+          <li><a href="healthcare-services.html#occupational-therapy">Occupational Therapy (OT)<span aria-hidden="true">→</span></a></li>
+          <li><a href="healthcare-services.html#speech-therapy">Speech Therapy (ST)<span aria-hidden="true">→</span></a></li>
+          <li><a href="healthcare-services.html#staffing">Healthcare Staffing Services<span aria-hidden="true">→</span></a></li>
+          <li><a href="healthcare-services.html#care-coordination">Care Coordination and Case Management<span aria-hidden="true">→</span></a></li>
+          <li><a href="healthcare-services.html#community-health">Community and Preventive Healthcare Services<span aria-hidden="true">→</span></a></li>
+        </ul>
+        <div class="hero-services__cta">
+          <a class="btn btn--gold" href="about.html#contact">Request Care</a>
+          <a class="btn btn--light" href="healthcare-services.html">View All Services</a>
+        </div>
+        <p>Services are subject to availability, applicable state licensing requirements, professional credentials, and regulatory approvals.</p>
+      </nav>
     </div>
   </div>
-  <div class="scroll-hint">SCROLL<i></i></div>
 </header>
-
-<!-- HEALTHCARE SERVICES -->
-<section>
-  <div class="container">
-    <div class="section-head center">
-      <span class="eyebrow" style="justify-content:center"><span class="dot"></span> Lifeline Healthcare Services</span>
-      <h2 class="h-md">Compassionate care at home and in the community</h2>
-      <p class="lead" style="margin-inline:auto">Home health, nursing and rehabilitation therapy from a division of Lifeline Emed Companies LLC.</p>
-    </div>
-    <div class="grid grid-4">
-      <a class="card reveal" href="healthcare-services.html#home-care"><h3>Home Health &amp; Personal Care</h3><p>Certified Home Health Aides, daily living assistance and senior care.</p></a>
-      <a class="card reveal" href="healthcare-services.html#physical-therapy"><h3>Physical Therapy</h3><p>Rehabilitation, mobility, balance and fall prevention.</p></a>
-      <a class="card reveal" href="healthcare-services.html#occupational-therapy"><h3>Occupational Therapy</h3><p>Daily living skills, home safety and functional independence.</p></a>
-      <a class="card reveal" href="healthcare-services.html#speech-therapy"><h3>Speech &amp; Language Therapy</h3><p>Speech, swallowing, voice and communication support.</p></a>
-    </div>
-    <div style="text-align:center;margin-top:32px"><a class="btn btn--gold" href="healthcare-services.html">View all healthcare services →</a></div>
-    <p style="text-align:center;font-size:13px;color:rgba(255,255,255,.75);margin-top:16px">Services are subject to availability, applicable state licensing requirements, professional credentials, and regulatory approvals.</p>
-  </div>
-</section>
 
 <!-- WHAT WE DO -->
 <section class="section--surface">
@@ -90,7 +92,7 @@
 </section>
 
 <!-- MISSION / VISION (RESEARCH) -->
-<section>
+<section class="section--surface">
   <div class="container">
     <div class="split">
       <div class="panel reveal"><div class="kicker">Our Mission</div><p style="color:var(--muted);margin-top:10px">To improve healthcare through innovative research, clinical excellence, education, community engagement, and strategic collaborations while maintaining the highest standards of scientific integrity, ethics, and participant safety.</p></div>
@@ -108,7 +110,7 @@
 </section>
 
 <!-- CLINICAL RESEARCH & TRIALS -->
-<section>
+<section class="section--surface">
   <div class="container">
     <div class="section-head"><span class="eyebrow"><span class="dot"></span> Clinical Research</span><h2 class="h-md">Clinical research &amp; clinical trials</h2></div>
     <div class="split">
@@ -130,7 +132,7 @@
 </section>
 
 <!-- RESEARCH STUDY DESIGNS -->
-<section>
+<section class="section--surface">
   <div class="container">
     <div class="section-head center"><span class="eyebrow" style="justify-content:center"><span class="dot"></span> Methodologies</span><h2 class="h-md">Research study designs</h2><p style="margin-inline:auto">A broad range of research methodologies across clinical, epidemiological, public health, quantitative, qualitative, and evidence-synthesis approaches.</p></div>
     <div class="grid grid-3"><div class="card reveal"><h3>Clinical Research</h3><div class="pill-list"><span>Clinical Trials</span><span>Investigator-Initiated Studies</span><span>Industry-Sponsored Research</span><span>Multi-Center Studies</span><span>Single-Center Studies</span><span>Medical Device Studies</span><span>Diagnostic Studies</span><span>Registry Studies</span><span>Real-World Evidence Studies</span><span>Post-Marketing Studies</span><span>Feasibility Studies</span><span>Pilot Studies</span></div></div><div class="card reveal"><h3>Epidemiological Research</h3><div class="pill-list"><span>Cross-Sectional</span><span>Cohort</span><span>Prospective Cohort</span><span>Retrospective Cohort</span><span>Case-Control</span><span>Longitudinal</span><span>Ecological</span><span>Descriptive</span><span>Analytical</span><span>Surveillance</span></div></div><div class="card reveal"><h3>Public Health Research</h3><div class="pill-list"><span>Community-Based Research</span><span>Population Health Studies</span><span>Health Equity Research</span><span>Health Promotion Studies</span><span>Program Evaluation</span><span>Needs Assessments</span><span>Community Health Assessments</span><span>Workforce Research</span></div></div><div class="card reveal"><h3>Quantitative Research</h3><div class="pill-list"><span>Experimental Studies</span><span>Randomized Control Trials</span><span>Non-Randomized Control Trials</span><span>Quasi-Experimental Studies</span><span>Survey Research</span><span>Comparative Research</span><span>Correlational Research</span><span>Secondary Data Analysis</span><span>Health Outcomes Research</span></div></div><div class="card reveal"><h3>Qualitative Research</h3><div class="pill-list"><span>Focus Group Discussions</span><span>In-Depth Interviews</span><span>Case Studies</span><span>Phenomenological Research</span><span>Grounded Theory</span><span>Ethnographic Research</span><span>Narrative Research</span><span>Content Analysis</span><span>Thematic Analysis</span></div></div><div class="card reveal"><h3>Evidence Synthesis</h3><div class="pill-list"><span>Systematic Reviews</span><span>Scoping Reviews</span><span>Literature Reviews</span><span>Meta-Analyses</span><span>Rapid Reviews</span><span>Evidence Mapping</span></div></div></div>
@@ -146,7 +148,7 @@
 </section>
 
 <!-- FUNDING & GRANTS -->
-<section>
+<section class="section--surface">
   <div class="container">
     <div class="section-head"><span class="eyebrow"><span class="dot"></span> Funding</span><h2 class="h-md">Research funding &amp; grant support</h2></div>
     <div class="split">
@@ -165,7 +167,7 @@
 </section>
 
 <!-- TRAINING -->
-<section>
+<section class="section--surface">
   <div class="container">
     <div class="section-head"><span class="eyebrow"><span class="dot"></span> Capacity Building</span><h2 class="h-md">Research training &amp; capacity building</h2><p>Developing the next generation of research professionals through education and workforce development.</p></div>
     <div class="panel reveal"><div class="pill-list"><span>Clinical Research</span><span>Good Clinical Practice (GCP)</span><span>Research Ethics</span><span>Clinical Trial Coordination</span><span>Research Methodology</span><span>Epidemiology</span><span>Biostatistics</span><span>Data Management</span><span>Scientific Writing</span><span>Grant Writing</span><span>Research Compliance</span><span>Public Health Research</span></div></div>
@@ -181,7 +183,7 @@
 </section>
 
 <!-- OUR COMMITMENT -->
-<section>
+<section class="section--surface">
   <div class="container">
     <div class="cta-band reveal">
       <h2>Our commitment</h2>

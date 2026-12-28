@@ -572,3 +572,52 @@ body.has-hero .nav.scrolled{background:transparent;backdrop-filter:none;border-b
 
 /* care team: keep the cards centred whatever the head count */
 .grid.care-team{grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center}
+
+/* ---------- Homepage only ---------- */
+.home-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,56px);align-items:center}
+.home .hero--dark{padding:calc(var(--nav-h) + 28px) 0 40px}
+.home .hero--dark .hero__brandline{margin-top:20px;font-size:clamp(30px,3.8vw,52px)}
+.home .hero--dark h1{display:flex;flex-wrap:wrap;gap:6px 0;margin:14px 0 18px;font-size:13px;line-height:1.7;letter-spacing:1.6px;
+  background:none;color:var(--gold-soft);-webkit-text-fill-color:var(--gold-soft)}
+.home .hero--dark h1 span:not(:last-child)::after{content:"•";margin:0 10px;opacity:.55}
+.home .hero--dark .hero__lead{margin-bottom:24px;font-size:16px}
+.home .hero--dark .hero__stats{margin-top:34px;gap:18px 40px}
+.home .hero--dark .hero__stats .s b{font-size:30px}
+.hero-services{padding:22px 22px 16px;border-radius:22px;background:rgba(9,16,29,.66);border:1px solid rgba(255,255,255,.16);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.hero-services h2{color:var(--gold-soft);font-size:13px;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:8px}
+.hero-services ul{list-style:none;margin:0;padding:0}
+.hero-services li+li{border-top:1px solid rgba(255,255,255,.1)}
+.hero-services li a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 8px;border-radius:8px;
+  color:#fff;font-size:14.5px;font-weight:500;line-height:1.35;transition:background .2s,color .2s}
+.hero-services li a span{color:var(--gold);transition:transform .2s}
+.hero-services li a:hover,.hero-services li a:focus-visible{background:rgba(255,255,255,.09);color:var(--gold-soft)}
+.hero-services li a:hover span{transform:translateX(3px)}
+.hero-services__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.hero-services__cta .btn{flex:1;justify-content:center;padding:11px 16px;font-size:13.5px;white-space:nowrap}
+.hero-services p{margin-top:10px;font-size:11px;line-height:1.5;color:rgba(255,255,255,.66)}
+/* tighter rhythm, centred headings, alternate shaded bands so text reads clearly over the skyline */
+body.has-hero.home section{padding:56px 0;background:rgba(5,10,20,.34)}
+body.has-hero.home .section--surface{background:rgba(5,10,20,.6)}
+.home section .section-head{margin:0 auto 32px;text-align:center}
+.home section .section-head p{margin-inline:auto}
+.home section .section-head .eyebrow{justify-content:center}
+@media(max-width:980px){
+  .home-hero{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  body.has-hero.home section{padding:40px 0}
+  .home .hero--dark h1{font-size:11.5px;letter-spacing:1.2px}
+  .home .hero--dark .hero__lead{font-size:14.5px}
+  .home .hero--dark .hero__stats{margin-top:28px}
+  .home .hero--dark .hero__stats .s b{font-size:24px}
+  .hero-services{padding:18px 14px 14px}
+}
+/* phones and tablets: services come before the numbers */
+@media(max-width:980px){
+  .home-hero{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .home-hero__intro{display:contents}
+  .home-hero .pill{align-self:flex-start}
+  .home-hero .hero-services{order:1;margin-top:24px}
+  .home-hero .hero__stats{order:2}
+}
