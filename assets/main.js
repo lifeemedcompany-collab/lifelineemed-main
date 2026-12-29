@@ -3,19 +3,19 @@
    ============================================================ */
 (function () {
   var NAV_LINKS = [
-    { label: "Home", href: "index.html" },
-    { label: "About", href: "about.html" },
-    { label: "Clinical Trials", href: "clinical-trials.html" },
-    { label: "Healthcare Services", href: "healthcare-services.html" },
-    { label: "Conferences & Events", href: "conferences.html" },
-    { label: "Training Programs", href: "training.html" },
-    { label: "Publications", href: "publications.html" },
-    { label: "Editorial Board", href: "editorial-board.html" },
+    { label: "Home", href: "/" },
+    { label: "About", href: "/about" },
+    { label: "Clinical Trials", href: "/clinical-trials" },
+    { label: "Healthcare Services", href: "/healthcare-services" },
+    { label: "Conferences & Events", href: "/conferences" },
+    { label: "Training Programs", href: "/training" },
+    { label: "Publications", href: "/publications" },
+    { label: "Editorial Board", href: "/editorial-board" },
     { label: "Journals", href: "https://journal.lifelineemed.com/", external: true }
   ];
 
-  var page = (location.pathname.split("/").pop() || "index.html");
-  if (page === "") page = "index.html";
+  var page = "/" + (location.pathname.split("/").pop() || "").replace(/\.html$/, "");
+  if (page === "/index") page = "/";
 
   function isActive(l) {
     if (l.href.split("#")[0] === page) return true;
@@ -44,11 +44,11 @@
   /* ---------- NAV ---------- */
   var navHtml =
     '<nav class="nav" id="siteNav"><div class="nav__inner">' +
-      '<a class="brand" href="index.html"><span class="brand__mark">' + logoSvg + '</span>' +
+      '<a class="brand" href="/"><span class="brand__mark">' + logoSvg + '</span>' +
         '<span class="brand__name"><b>Lifeline Emed</b><span>Companies</span></span></a>' +
-      '<ul class="nav__links">' + NAV_LINKS.filter(function (l) { return l.href !== "index.html"; }).map(navItemHtml).join("") + "</ul>" +
+      '<ul class="nav__links">' + NAV_LINKS.filter(function (l) { return l.href !== "/"; }).map(navItemHtml).join("") + "</ul>" +
       '<div class="nav__actions">' +
-        '<a class="btn btn--gold" href="about.html#contact">Submit Manuscript</a>' +
+        '<a class="btn btn--gold" href="/about#contact">Submit Manuscript</a>' +
         '<button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>' +
       "</div>" +
     "</div></nav>" +
@@ -60,7 +60,7 @@
         }
         return out;
       }).join("") +
-      '<a class="btn btn--gold" href="about.html#contact">Submit Manuscript</a>' +
+      '<a class="btn btn--gold" href="/about#contact">Submit Manuscript</a>' +
     "</ul></div>";
 
   /* ---------- FOOTER ---------- */
@@ -68,7 +68,7 @@
     '<footer class="footer"><div class="container">' +
       '<div class="footer__top">' +
         '<div class="footer__brand">' +
-          '<a class="brand" href="index.html"><span class="brand__mark">' + logoSvg + '</span>' +
+          '<a class="brand" href="/"><span class="brand__mark">' + logoSvg + '</span>' +
             '<span class="brand__name"><b>Lifeline Emed</b><span>Companies</span></span></a>' +
           "<p>A US-based organization advancing scholarly publishing, healthcare innovation, scientific research, education, and international collaboration.</p>" +
           '<div class="contacts">' +
@@ -77,28 +77,28 @@
           "</div>" +
         "</div>" +
         '<div><h4>Explore</h4><ul>' +
-          '<li><a href="index.html">Home</a></li>' +
-          '<li><a href="about.html">About Us</a></li>' +
-          '<li><a href="about.html#services">Our Services</a></li>' +
-          '<li><a href="clinical-trials.html">Clinical Trials</a></li>' +
-          '<li><a href="healthcare-services.html">Healthcare Services</a></li>' +
-          '<li><a href="conferences.html">Conferences &amp; Events</a></li>' +
-          '<li><a href="training.html">Training Programs</a></li>' +
+          '<li><a href="/">Home</a></li>' +
+          '<li><a href="/about">About Us</a></li>' +
+          '<li><a href="/about#services">Our Services</a></li>' +
+          '<li><a href="/clinical-trials">Clinical Trials</a></li>' +
+          '<li><a href="/healthcare-services">Healthcare Services</a></li>' +
+          '<li><a href="/conferences">Conferences &amp; Events</a></li>' +
+          '<li><a href="/training">Training Programs</a></li>' +
         "</ul></div>" +
         '<div><h4>Publishing</h4><ul>' +
-          '<li><a href="publications.html">Publications</a></li>' +
+          '<li><a href="/publications">Publications</a></li>' +
           '<li><a href="https://journal.lifelineemed.com/" target="_blank" rel="noopener">Journals (AJRI)</a></li>' +
-          '<li><a href="research-areas.html">Research Areas</a></li>' +
-          '<li><a href="editorial-board.html">Editorial Board</a></li>' +
+          '<li><a href="/research-areas">Research Areas</a></li>' +
+          '<li><a href="/editorial-board">Editorial Board</a></li>' +
           '<li><a href="https://journal.lifelineemed.com/" target="_blank" rel="noopener">Author Guidelines</a></li>' +
-          '<li><a href="about.html#contact">Submit Manuscript</a></li>' +
+          '<li><a href="/about#contact">Submit Manuscript</a></li>' +
         "</ul></div>" +
         '<div><h4>Legal</h4><ul>' +
-          '<li><a href="privacy-policy.html">Privacy Policy</a></li>' +
-          '<li><a href="terms-of-service.html">Terms of Service</a></li>' +
-          '<li><a href="cookie-policy.html">Cookie Policy</a></li>' +
-          '<li><a href="disclaimer.html">Disclaimer</a></li>' +
-          '<li><a href="accessibility-statement.html">Accessibility</a></li>' +
+          '<li><a href="/privacy-policy">Privacy Policy</a></li>' +
+          '<li><a href="/terms-of-service">Terms of Service</a></li>' +
+          '<li><a href="/cookie-policy">Cookie Policy</a></li>' +
+          '<li><a href="/disclaimer">Disclaimer</a></li>' +
+          '<li><a href="/accessibility-statement">Accessibility</a></li>' +
         "</ul></div>" +
       "</div>" +
       '<div class="footer__bottom">' +
